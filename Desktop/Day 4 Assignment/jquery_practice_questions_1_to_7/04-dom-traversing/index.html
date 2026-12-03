@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Traversing Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="card">
+  <span class="eyebrow">PRACTICE 04 · DOM TRAVERSING</span>
+  <h1>DOM Traversing Explorer</h1>
+  <p>Click any student. The selected item, its parent list and its siblings will be highlighted.</p>
+  <ul id="studentList" class="student-list">
+    <li><button class="student">Aarav — Computer Science</button></li>
+    <li><button class="student">Diya — Information Technology</button></li>
+    <li><button class="student">Kabir — Electronics</button></li>
+    <li><button class="student">Meera — Computer Science</button></li>
+  </ul>
+  <div class="legend">
+    <span><i class="dot selected-dot"></i> Selected item</span>
+    <span><i class="dot sibling-dot"></i> Sibling items</span>
+    <span><i class="dot parent-dot"></i> Parent list</span>
+  </div>
+  <p id="traverseMessage" class="hint">No student selected.</p>
+</main>
+</body>
+</html>

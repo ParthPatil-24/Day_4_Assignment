@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Details (AJAX)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="card">
+  <span class="eyebrow">PRACTICE 05 · AJAX</span>
+  <h1>Employee Directory</h1>
+  <p>Load a sample employee record from JSONPlaceholder.</p>
+  <div class="inline-form">
+    <label class="sr-only" for="employeeId">Employee ID</label>
+    <input id="employeeId" type="number" min="1" max="10" value="1">
+    <button id="loadEmployee">Load Details</button>
+  </div>
+  <section id="employeeResult" class="result-panel" aria-live="polite">
+    <p class="muted">Employee details will appear here.</p>
+  </section>
+</main>
+</body>
+</html>

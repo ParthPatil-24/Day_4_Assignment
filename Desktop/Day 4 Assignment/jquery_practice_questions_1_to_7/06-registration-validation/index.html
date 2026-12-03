@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="card">
+  <span class="eyebrow">PRACTICE 06 · FORM VALIDATION</span>
+  <h1>Student Registration</h1>
+  <p>Complete the form. All fields are required.</p>
+  <form id="registrationForm" class="form-grid" novalidate>
+    <label>Full name<input id="fullName" type="text" placeholder="e.g. Priya Sharma"></label>
+    <label>Email address<input id="email" type="email" placeholder="name@example.com"></label>
+    <label>Phone number<input id="phone" type="tel" placeholder="10-digit mobile number"></label>
+    <label>Password<input id="password" type="password" placeholder="At least 8 characters"></label>
+    <button type="submit">Register Student</button>
+  </form>
+  <div id="formMessage" class="message" aria-live="polite"></div>
+</main>
+</body>
+</html>

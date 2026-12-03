@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="wide-card">
+  <span class="eyebrow">PRACTICE 07 · AJAX & DYNAMIC LOADING</span>
+  <div class="heading-row">
+    <div><h1>Product Store</h1><p>Products are loaded from a sample REST API.</p></div>
+    <button id="loadProducts">Load Products</button>
+  </div>
+  <p id="productStatus" class="hint" aria-live="polite">Click “Load Products” to get started.</p>
+  <section id="productGrid" class="product-grid"></section>
+</main>
+</body>
+</html>
